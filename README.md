@@ -11,7 +11,12 @@ Atualmente, desenvolvo diversos projetos de forma privada, com foco em aprendiza
 
 ## 🚀 Projetos em destaque
 - 🦠[Curso de introdução ao R com aplicações em epidemiologia](https://emanuelfps.github.io/introducao-ao-r/)
-- 
 
 ## 📁 Outros projetos
-- 
+- 💳[Análise discriminante em detecção de risco de crédito](https://github.com/EmanuelFPS/analise-discriminante-em-deteccao-de-risco-de-credito)
+- 📺[Segmentação de usuários de uma plataforma de streaming](https://github.com/EmanuelFPS/segmentacao-de-usuarios-de-uma-plataforma-streaming)
+- 🛒[Análise fatorial aplicada ao comportamento do consumidor](https://github.com/EmanuelFPS/analise-fatorial-aplicada-ao-comportamento-do-consumidor)
+- 🙂[PCA aplicado em escala Likert](https://github.com/EmanuelFPS/pca-aplicado-em-escala-likert)
+
+## ⏳ Projetos pendentes
+- 🗺️Framework para análise demográfica e epidemiológica
